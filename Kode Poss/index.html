@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pencarian Kode Pos</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="header">Kode Pos Indonesia</div>
+
+    <div class="container">
+      <h2>Pencarian Kode Pos</h2>
+
+      <label for="provinsi">Provinsi:</label>
+      <select id="provinsi">
+        <option value="">-- Pilih Provinsi --</option>
+        <option value="Jawa Timur">Jawa Timur</option>
+      </select>
+
+      <label for="kota">Kota/Kabupaten:</label>
+      <select id="kota">
+        <option value="">-- Pilih Kota/Kabupaten --</option>
+        <option value="Surabaya">Surabaya</option>
+      </select>
+
+      <label for="kodepos">Kode Pos:</label>
+      <input type="text" id="kodepos" placeholder="contoh: 60111" />
+
+      <button onclick="cariKodePos()">Cari</button>
+
+      <div id="hasil"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

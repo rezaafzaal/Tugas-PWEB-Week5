@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dynamic Drop Down List</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h2>Dynamic Drop Down List dengan JavaScript</h2>
+
+    <label for="produk">Pilih Jenis Produk:</label>
+    <select id="produk" onchange="updateMerk()">
+      <option value="">Pilih Jenis Produk</option>
+      <option value="Desktop">Desktop</option>
+      <option value="Laptop">Laptop</option>
+      <option value="Smartphone">Smartphone</option>
+    </select>
+
+    <label for="merk">Pilih Merk:</label>
+    <select id="merk">
+      <option value="">Pilih Merk</option>
+    </select>
+
+    <script src="script.js"></script>
+  </body>
+</html>

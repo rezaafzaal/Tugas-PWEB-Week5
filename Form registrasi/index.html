@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Registrasi</title>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Form Registrasi</h2>
+
+      <form action="#" method="post">
+        <label for="Name">Nama:</label><br />
+        <input
+          list="Daftar_Nama"
+          id="Name"
+          name="Name"
+          required
+          oninvalid="this.setCustomValidity('Nama tidak boleh kosong!')"
+          oninput="this.setCustomValidity('')"
+        /><br /><br />
+        <datalist id="Daftar_Nama">
+          <option value="Reza"></option>
+          <option value="Pasya"></option>
+          <option value="Akmal"></option>
+          <option value="Raynald"></option>
+          <option value="Ferdian"></option>
+        </datalist>
+
+        <label for="NIM">NIM:</label><br />
+        <input
+          type="text"
+          id="NIM"
+          name="NIM"
+          required
+          oninvalid="this.setCustomValidity('NIM wajib diisi!')"
+          oninput="this.setCustomValidity('')"
+        /><br /><br />
+
+        <label for="Matkul">Mata Kuliah:</label><br />
+        <input
+          type="text"
+          id="Matkul"
+          name="Matkul"
+          required
+          oninvalid="this.setCustomValidity('Mata kuliah harus diisi!')"
+          oninput="this.setCustomValidity('')"
+        /><br /><br />
+
+        <label for="Dosen">Dosen:</label><br />
+        <input
+          type="text"
+          id="Dosen"
+          name="Dosen"
+          required
+          oninvalid="this.setCustomValidity('Nama dosen tidak boleh kosong!')"
+          oninput="this.setCustomValidity('')"
+        /><br /><br />
+
+        <input type="submit" value="Submit" />
+      </form>
+    </div>
+  </body>
+</html>
